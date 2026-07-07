@@ -1,0 +1,6 @@
+{
+  "name": "File Metadata Extractor",
+  "description": "An offline-first utility that extracts and displays rich metadata from files, including images (EXIF, dimensions) and PDFs (metadata, page counts).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
